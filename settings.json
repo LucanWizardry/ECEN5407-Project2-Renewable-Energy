@@ -1,0 +1,88 @@
+
+{
+  "housing": {
+    "utility_scale": 0.10,
+    "categories": [
+      {
+        "type": "Detached",
+        "city_units": 249668,
+        "units_per_building": 1,
+        "pv_adoption_weight": 1.00,
+        "battery_kWh": 13.5,
+        "battery_kW": 6.0
+      },
+      {
+        "type": "Attached",
+        "city_units": 51941,
+        "units_per_building": 1,
+        "pv_adoption_weight": 0.65,
+        "battery_kWh": 11.25,
+        "battery_kW": 5.0
+      },
+      {
+        "type": "Multifamily 2-4",
+        "city_units": 44988,
+        "units_per_building": 3,
+        "pv_adoption_weight": 0.40,
+        "battery_kWh": 27.0,
+        "battery_kW": 12.0
+      },
+      {
+        "type": "Multifamily 5-19",
+        "city_units": 51607,
+        "units_per_building": 12,
+        "pv_adoption_weight": 0.30,
+        "battery_kWh": 67.5,
+        "battery_kW": 30.0
+      },
+      {
+        "type": "Multifamily 20+",
+        "city_units": 120415,
+        "units_per_building": 40,
+        "pv_adoption_weight": 0.20,
+        "battery_kWh": 202.5,
+        "battery_kW": 90.0
+      }
+    ]
+  },
+
+  "adoption": {
+    "start_year": 2022,
+    "end_year": 2028,
+    "reference_city_housing_units": 524859,
+    "first_year_pv_target_fraction": 0.035,
+
+    "battery_attachment_by_year": {
+      "2022": 0.20,
+      "2023": 0.20,
+      "2024": 0.35,
+      "2025": 0.50,
+      "2026": 0.60,
+      "2027": 0.70,
+      "2028": 0.75
+    }
+  },
+
+  "battery": {
+    "round_trip_efficiency": 0.85,
+    "soc_min": 0.10,
+    "soc_max": 0.90,
+    "soc_initial": 0.50,
+    "ambient_C": 25.0,
+    "temperature_model_enabled": true
+  },
+
+  "simulation": {
+    "mode": "stock_only",
+    "timestep_minutes": 5,
+
+    "charge_power_fraction": 0.15,
+    "discharge_power_fraction": 0.50,
+
+    "minimum_surplus_MW": 0.0,
+    "minimum_deficit_MW": 0.0,
+
+    "input_csv": "examples/grid_input.csv",
+    "output_dir": "outputs"
+  }
+}
