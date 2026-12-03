@@ -1,0 +1,45 @@
+T&D model summary
+=================
+
+                                               metric                                value       limit status
+                                   Data period (days)                                366.0                   
+                                    Sources submitted                                   16                   
+                                    Annual load (GWh)                                407.5                   
+                               Supply submitted (GWh)                                669.5                   
+                Wind/solar curtailed to balance (GWh)                                262.0                   
+                                Unserved energy (MWh)                                  0.0           0   PASS
+                           Hours with unserved energy                                    0           0   PASS
+                           Auto sources dispatched by year-ahead schedule (linear program)                   
+  Extra firm capacity needed to serve every hour (MW)                                  0.0           0   PASS
+                                  Substations modeled                                   10                   
+                    New substations added for sources                                    0                   
+                           Route miles of 138 kV line                                165.7                   
+                                Power flows converged                       8,784 of 8,784         all   PASS
+                              Network losses (GWh/yr)                                20.37                   
+                           Network losses (% of load)                                  5.0                   
+                                Peak-hour losses (MW)                                10.44                   
+                      Max circuit loading, normal (%)                                 68.1         100   PASS
+                                  Most loaded circuit                Silvergate-Mission #1                   
+                       Max 138/12 kV bank loading (%)                                 54.5         100   PASS
+            Max plant step-up transformer loading (%)                                 89.6         100   PASS
+                            138 kV voltage range (pu)                        0.999 - 1.021 0.95 - 1.05   PASS
+            Hours any 138 kV bus outside 0.95-1.05 pu                                    0                   
+                  12 kV substation voltage range (pu)                        1.010 - 1.030 1.01 - 1.03       
+                          Single outages (P1) failing                              0 of 16           0   PASS
+                Corridor losses (P7) with a shortfall                              0 of 10           0   PASS
+                         Rooftop solar submitted (MW)                                 50.6                   
+                    Rooftop solar as % of system peak                                 45.1                   
+                     Feeder hosting limit (% of peak)                                  100                   
+               Feeder hosting limit, system-wide (MW)                                112.2               PASS
+Feeder voltage change, sharpest 5-min solar swing (%)                                  0.4           3   PASS
+    Feeder voltage change if all rooftop PV trips (%)                                 2.61           3   PASS
+Feeder hours above 1.05 pu at submitted rooftop solar                                    0           0   PASS
+                      Transmission capital, base ($M)                                555.0                   
+              Transmission cost, base ($/MWh of load)                                 90.5                   
+              Transmission capital, high CA case ($M)                               1083.0                   
+                          T&D O&M, base ($M per year)                                  7.8                   
+                  Capital + O&M, base ($/MWh of load)                                109.7                   
+
+Input warnings:
+- San Vicente pumped storage: connected at 200 MW of its 500 MW nameplate (grid_mw)
+- Borrego Springs Solar: no size given, used its maximum output 21.7 MW

@@ -1,0 +1,9 @@
+metric,value
+dispatch_method,year-ahead schedule (linear program)
+annual_customer_load_gwh,408.6586496
+annual_unserved_gwh_before_network_losses,0.0
+renewable_curtailment_gwh,265.31820626988446
+max_post_balance_power_mismatch_mw,6.394884621840902e-14
+max_battery_soc_equation_residual_mwh,2.291500322826323e-13
+network_losses_included_in_dispatch,NO
+note,Original schedule assumes cyclic SOC; no fixed initial SOC specified

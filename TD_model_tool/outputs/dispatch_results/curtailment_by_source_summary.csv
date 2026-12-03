@@ -1,0 +1,7 @@
+source,category,available_energy_gwh_2012,curtailed_energy_gwh_2012,curtailed_energy_gwh_8760_equiv,curtailment_pct_of_available,hours_with_curtailment,peak_curtailed_power_mw
+Kumeyaay wind,wind,267.39677,127.30371,126.95588,47.60854,3403.00000,82.50710
+Tule wind,wind,255.72376,119.96449,119.63672,46.91175,3403.00000,82.50710
+Ramona 1 PV+battery,utility_solar,4.58549,1.50321,1.49910,32.78184,1809.00000,1.81455
+Valley Center 1 PV+battery,utility_solar,5.40217,1.76508,1.76026,32.67355,1821.00000,2.27635
+Borrego Springs Solar,utility_solar,34.41562,11.77131,11.73915,34.20340,1842.00000,21.07440
+Residential solar,residential_solar,105.71880,0.37676,0.37573,0.35638,118.00000,10.47437

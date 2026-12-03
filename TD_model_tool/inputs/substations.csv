@@ -1,0 +1,11 @@
+name,kind,lat,lon,load_share,banks,bank_mva,existing,reactor_mvar,notes
+Mission,load_center,32.779,-117.152,1,6,28,no,0,Only load center (Miramar is off limits)
+Boulevard,generation,32.663,-116.274,,,,no,0,Wind hub: Kumeyaay and Tule connect here (no reactor needed: 138 kV stays below 1.05 pu)
+San Vicente,generation,32.9148,-116.933,,,,no,0,Pumped storage plant switchyard
+East County,generation,32.752,-116.93,,,,no,0,"Switching station on the Boulevard-Mission line, gives San Vicente a second path"
+Fallbrook,generation,33.38555,-117.23447,,,,no,0,Fallbrook battery switchyard
+Vista,generation,33.207233,-117.252822,,,,no,0,Melrose battery switchyard
+Escondido,generation,33.12444,-117.1143,,,,no,0,Escondido battery switchyard
+Poway,generation,32.93363,-117.03787,,,,no,0,Nighthawk battery switchyard
+Silvergate,generation,32.6975,-117.1465,,,,no,0,"Silvergate substation, Sampson St and Harbor Dr (approximate location); Peregrine battery connects here"
+Otay Mesa,generation,32.570556,-116.910833,,,,no,0,Gateway battery switchyard
