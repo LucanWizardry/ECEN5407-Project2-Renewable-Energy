@@ -1,0 +1,9 @@
+.venv/
+**/.venv/
+**/__pycache__/
+*.pyc
+**/.pytest_cache/
+*_baseline.csv
+*_baseline.xlsx
+TD_model_tool/inputs/timeseries_backup.csv
+TD_model_tool/inputs/timeseries_backup.csv

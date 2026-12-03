@@ -1,0 +1,17 @@
+metric,value,unit
+renewable_curtailment_2012,262.68455482542674,GWh over 8784h
+renewable_curtailment_annualized,261.96683746251574,GWh/8760h
+wind_curtailment,246.59259821186274,GWh/8760h
+utility_solar_curtailment,14.998508946479207,GWh/8760h
+residential_solar_curtailment,0.375730304173755,GWh/8760h
+renewable_curtailment_share_of_available,39.017814058736846,%
+curtailment_hours,3431.0,2012 hours
+worst_curtailment_hour,2012-03-08 12:00:00,2012 local model time
+worst_curtailment_hour_mw,190.01677500000005,MW
+worst_curtailment_day,2012-03-08,2012 model date
+worst_curtailment_day_mwh,3428.29601489,MWh
+worst_curtailment_week_start,2012-03-02 08:00:00,2012 local model time
+worst_curtailment_week_end,2012-03-09 07:00:00,2012 local model time
+worst_curtailment_week_mwh,15479.946818532539,MWh
+worst_curtailment_month,2012-03,2012 model month
+worst_curtailment_month_gwh,44.59775834206361,GWh

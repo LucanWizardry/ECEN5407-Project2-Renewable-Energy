@@ -1,0 +1,22 @@
+metric,value,unit
+dispatch_method,year-ahead schedule (linear program),
+hours_in_dataset,8784.0,h
+energy_annualization_factor,0.9972677595628415,8760 / modeled hours
+load_full_2012,408.6586496,GWh over 8784 modeled hours
+annual_load,407.5420959125683,GWh/8760h
+served_load,407.5420959125683,GWh/8760h
+unserved_energy,0.0,MWh/8760h
+shortfall_hours,0.0,modeled hours
+peak_load,112.1703,MW
+wind_delivered,275.09864717156165,GWh/8760h
+utility_solar_delivered,29.283452809367738,GWh/8760h
+residential_solar_delivered,105.05422488685538,GWh/8760h
+renewable_gas_generation,8.353681000715103,GWh/8760h
+pumped_hydro_discharge,6.433946749742415,GWh/8760h
+pumped_hydro_charge,8.197445074169291,GWh/8760h
+bess_discharge,63.31699752377718,GWh/8760h
+bess_charge,71.80140915528187,GWh/8760h
+demand_response,0.0,GWh equivalent/8760h
+renewable_curtailment,261.96683746251574,GWh/8760h
+max_balance_residual,5.684341886080802e-14,MW
+utility_battery_count,7,units
